@@ -313,6 +313,14 @@ main { padding-bottom: clamp(3rem, 8vw, 6rem); }
       rgba(239, 231, 214, 0.90) 100%),
     url('/images/site/profielfotos/alex3.jpg');
 }
+.card--honden {
+  background-image:
+    linear-gradient(to bottom,
+      rgba(239, 231, 214, 0.78) 0%,
+      rgba(239, 231, 214, 0.55) 38%,
+      rgba(239, 231, 214, 0.90) 100%),
+    url('/images/site/profielfotos/pootjes.png');
+}
 
 /* =========================================================
    FOOTER  (dunne groene strook, zelfde hoogte als topbar)
