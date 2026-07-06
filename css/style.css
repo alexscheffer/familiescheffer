@@ -393,6 +393,40 @@ body { min-height: 100vh; display: flex; flex-direction: column; }
 }
 
 /* =========================================================
+   SOURCE QUOTE  (langer citaat uit externe bron, bv. Pandora)
+   Parkament-diep vlak met terracotta-streep links; leest
+   duidelijk als tekst van iemand anders, niet als onze eigen.
+   ========================================================= */
+.source-quote {
+  margin: clamp(1.4rem, 3vw, 2rem) 0 0;
+  padding: clamp(1.2rem, 3vw, 1.6rem) clamp(1.2rem, 3vw, 1.8rem);
+  background: var(--paper-deep);
+  border-left: 3px solid var(--terra);
+  border-radius: 2px;
+  color: var(--ink-soft);
+}
+.source-quote > *:first-child { margin-top: 0; }
+.source-quote > *:last-child  { margin-bottom: 0; }
+.source-quote p { max-width: 60ch; margin: 0 0 0.9rem; }
+.source-quote h3 {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: var(--ink);
+  margin: 1.6rem 0 0.5rem;
+  letter-spacing: 0.01em;
+}
+.source-quote h3:first-of-type { margin-top: 0; }
+.source-quote footer {
+  margin-top: 1.1rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+}
+.source-quote cite { font-style: normal; }
+.source-quote a { color: var(--green-deep); }
+
+/* =========================================================
    DOG SUMMARY  (overzichts-blokken op /honden/)
    Foto links, naam + intro + "Lees meer" rechts.
    Op mobiel stapelen ze; op desktop staan ze naast elkaar.
